@@ -199,39 +199,39 @@ label{
 }
 #view_name{
     position: relative;
-    left: 170px;
-    top: 60px;
+    left: 20px;
+    top: 220px;
 }
 .view_employee_photo{
     position: relative;
-    right: 240px;
-    bottom: 70px;
+    left: 70px;
+    bottom: 130px;
     border-radius: 50%;
     box-shadow: 2px 2px 5px black;
 }
 #view_email{
     position: relative;
-    left: 100px;
-    top: 90px;
+    left: 20px;
+    top: 215px;
     font-weight: 500;
 }
 #view_phone{
     position: relative;
-    left: -45px;
-    top: 120px;
+    left: 14px;
+    top: 215px;
     font-weight: 500;
     
 }
 
 .view_dob{
      position: relative;
-    left: -25px;
-    top: 120px;
+    left: 17px;
+    top: 215px;
     font-weight: 500;
 }
 #view_designation{
       position: relative;
-   right: 170px;
-    top: 170px;
+     left: 20px;
+    top: 220px;
     font-weight: 500;
-}
+} 
